@@ -3,7 +3,7 @@
 ## Executive Overview
 An end-to-end Business Intelligence and Quality Analytics solution built in **Power BI** to analyze **1,000 manufacturing quality inspection records** across **100 unique SKUs** (`Jan 2024 – Jun 2024`). Designed using **Six Sigma (DMAIC)** and **Pareto (80/20)** frameworks to isolate high-cost failure modes, inspection bottlenecks, and critical severity losses totaling **₹5,07,627.15**.
 
-![Dashboard Overview](Dashboard_Overview.png)
+![Dashboard Overview](Quality_Control_Star_Schema.png)
 
 ---
 
@@ -15,7 +15,7 @@ Instead of relying on a flat file, the dataset was normalized into a **3-table r
 * **`Dim_Date` (182 rows):** Dynamic DAX corporate calendar (`CALENDAR` + `ADDCOLUMNS`) with numeric sorting keys (`Month_No`, `Day_Of_Week`) for chronological trend reporting.
 * **Relationships:** Strict `1:*` (One-to-Many) **Single-direction** cross-filtering from Dimension tables to `Fact_Defects`.
 
-![Star Schema Data Model](Star_Schema_Model.png)
+![Star Schema Data Model](Quality_Control_Star_Schema.png)
 
 ---
 
